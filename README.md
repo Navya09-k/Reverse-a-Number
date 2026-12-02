@@ -1,2 +1,6 @@
-# Reverse-a-Number
-This Python program reverses the digits of a given non-negative integer using a while loop.
+n = int(input("Enter a number: "))
+rev = 0
+while n > 0:
+    rev = rev * 10 + n % 10
+    n //= 10
+print("Reversed Number =", rev)
